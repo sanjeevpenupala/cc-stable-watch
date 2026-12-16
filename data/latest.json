@@ -1096,5 +1096,14 @@
     "source": "npm-registry",
     "changelog_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
     "notes": null
+  },
+  {
+    "channel": "latest",
+    "version": "2.1.349",
+    "published_to_npm_at": "2026-12-16T15:17:50.010Z",
+    "first_observed_utc": "2026-12-16T19:29:37.642Z",
+    "source": "npm-registry",
+    "changelog_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "notes": null
   }
 ]
